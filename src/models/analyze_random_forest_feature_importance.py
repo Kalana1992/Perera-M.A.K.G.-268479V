@@ -51,7 +51,7 @@ RANDOM_STATE = 42
 N_SPLITS = 5
 N_REPEATS = 5
 SCORING = "average_precision"
-TOP_N = 15
+TOP_N = 20
 
 
 # =========================================================
