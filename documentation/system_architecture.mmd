@@ -1,0 +1,17 @@
+flowchart TB
+    A["Olist Brazilian E-Commerce Dataset<br/>9 CSV files"]
+    B["Python data engineering<br/>Validation • profiling • ingestion • quality checks"]
+    C[("DuckDB database<br/>9 source tables • 21 registered analytical views")]
+    D["SQL analytical views<br/>Sales • delivery • customer • geographic • seller"]
+    E["Streamlit BI-DSS application<br/>Executive Overview + 5 pages"]
+    F["Power BI reporting<br/>Separate interface • DuckDB ODBC • Import mode"]
+    G["Python ML dataset preparation<br/>96,456 records • 20 predictors"]
+    H["Model training and evaluation<br/>Logistic Regression baseline • Random Forest"]
+    I[("Saved model artefacts<br/>Joblib models • threshold JSON")]
+    J["Business users and management<br/>Performance monitoring • delivery-risk insights • decisions"]
+    A --> B --> C
+    C --> D --> E
+    C --> F
+    A --> G --> H --> I --> E
+    E --> J
+    F --> J
