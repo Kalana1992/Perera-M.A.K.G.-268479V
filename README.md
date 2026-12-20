@@ -188,7 +188,7 @@ The Streamlit application provides six main sections:
 From the project root directory, activate the Python virtual environment and run:
 
 ```bash
-streamlit run app.py
+.venv/bin/python -m streamlit run app.py
 ```
 
 The application will be accessible through the local Streamlit address displayed in the terminal.
@@ -214,9 +214,11 @@ Ecommerce_BI_DSS_Capstone/
 │
 ├── app.py
 ├── requirements.txt
+├── requirements-lock.txt
 ├── README.md
 │
 ├── config/
+│   └── project.yaml
 │
 ├── data/
 │   ├── raw/
@@ -227,6 +229,7 @@ Ecommerce_BI_DSS_Capstone/
 │   └── ecommerce.duckdb
 │
 ├── documentation/
+│   ├── APPENDIX_A_REPRODUCIBILITY.md
 │   ├── DEVELOPMENT_PLAN.md
 │   └── system_architecture.mmd
 │
@@ -259,14 +262,16 @@ Ecommerce_BI_DSS_Capstone/
 └── tests/
 ```
 
+The project is organised into separate modules for data engineering, database management, analytical processing, machine learning, application development, documentation, and testing.
+
 ## 10. Installation and Setup
 
 ### Prerequisites
 
-- Ubuntu 24.04 or compatible Linux environment.
+- Ubuntu 24.04 or a compatible Linux environment.
 - Python 3.12.
 - Git.
-- Required Python packages listed in `requirements.txt`.
+- Git LFS (required for repository files managed through Git LFS).
 
 ### Clone the Repository
 
@@ -284,34 +289,76 @@ source .venv/bin/activate
 
 ### Install Dependencies
 
+For installation using the documented package constraints:
+
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
+For installation using the recorded package versions:
+
+```bash
+pip install -r requirements-lock.txt
+```
+
 ### Dataset and Database
 
-Place the Olist CSV files in `data/raw/`.
+The repository includes the nine original Olist CSV datasets under:
 
-The DuckDB database is stored at:
+`data/raw/`
+
+The DuckDB analytical database is located at:
 
 `database/ecommerce.duckdb`
 
-Large raw datasets and generated model artifacts may require separate handling and are not necessarily included in a standard GitHub clone.
+The trained machine-learning model artefacts are stored under:
+
+`models/artifacts/`
+
+These files are maintained within the repository. Git LFS must be installed and configured when retrieving files managed through Git LFS.
+
+### Run the Streamlit Application
+
+From the project root, with the virtual environment activated:
+
+```bash
+.venv/bin/python -m streamlit run app.py
+```
+
+The application will be accessible through the local URL displayed in the terminal.
 
 ## 11. Reproducibility and Limitations
 
-The project uses documented preprocessing pipelines, model configurations, and random seeds to support reproducibility.
+The project documents its data preparation procedures, machine-learning configurations, evaluation methodology, and execution environment to support reproducibility and technical transparency.
 
-Important considerations:
+A detailed reproducibility checklist is provided in:
 
-- The predictive dataset contains only eligible orders with the required delivery and timestamp information.
+`documentation/APPENDIX_A_REPRODUCIBILITY.md`
+
+The appendix documents:
+
+- Python environment, dependencies, and hardware specifications.
+- Dataset sources, availability, and data preparation procedures.
+- Data validation and database ingestion processes.
+- Training and test dataset construction.
+- Machine-learning preprocessing pipelines and model configurations.
+- Random seeds, model hyperparameters, and decision-threshold selection.
+- Evaluation results and generated model artefacts.
+- Instructions for reproducing the main development and modelling steps.
+
+### Limitations and Considerations
+
+- The predictive dataset contains eligible orders with the required delivery and timestamp information.
 - The late-delivery target is defined using actual and estimated delivery dates.
-- The evaluation uses a stratified group-based split rather than a chronological time-based split.
-- The selected prediction threshold reflects a precision-recall trade-off.
+- The evaluation uses a stratified group-based split rather than a chronological time-based split. Temporal validation would provide additional evidence of performance on future orders.
+- The selected prediction threshold reflects a trade-off between precision and recall.
 - Some source datasets contain missing values, duplicate records, and relationship multiplicities that require careful interpretation.
-- Predictive performance should be validated further before using the model for operational decisions.
-- The current implementation uses a batch data ingestion process rather than a real-time streaming pipeline.
+- Permutation feature importance indicates predictive contribution and does not establish causal relationships.
+- Predictive performance should be validated further before operational deployment.
+- The current implementation uses batch data ingestion rather than a real-time streaming pipeline.
+
+These limitations are considered when interpreting the analytical findings and assessing the system's suitability for practical business decision-making.
 
 ## 12. Repository
 
