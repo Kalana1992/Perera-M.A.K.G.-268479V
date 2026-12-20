@@ -1,0 +1,138 @@
+{
+    "project": "E-Commerce Business Intelligence and Decision Support System",
+    "database": "/home/kalana/projects/Ecommerce_BI_DSS_Capstone/database/ecommerce.duckdb",
+    "execution_timestamp": "2026-12-19T14:53:03.219383+00:00",
+    "total_sql_files": 21,
+    "total_views_created_and_verified": 21,
+    "execution_order": [
+        "vw_delivery_performance",
+        "vw_geolocation_by_zip",
+        "vw_installment_performance",
+        "vw_order_sales",
+        "vw_payment_method_performance",
+        "vw_payment_performance",
+        "vw_product_sales",
+        "vw_review_performance",
+        "vw_seller_geographic_performance",
+        "vw_category_performance",
+        "vw_customer_performance",
+        "vw_delivery_satisfaction",
+        "vw_executive_kpis",
+        "vw_geographic_performance",
+        "vw_geolocation_by_zip_quality",
+        "vw_monthly_sales_performance",
+        "vw_order_sales_reconciled",
+        "vw_seller_performance",
+        "vw_customer_geography",
+        "vw_seller_geography",
+        "vw_delivery_geographic_performance"
+    ],
+    "views": [
+        {
+            "view_name": "vw_delivery_performance",
+            "source_file": "vw_delivery_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_geolocation_by_zip",
+            "source_file": "vw_geolocation_by_zip.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_installment_performance",
+            "source_file": "vw_installment_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_order_sales",
+            "source_file": "vw_order_sales.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_payment_method_performance",
+            "source_file": "vw_payment_method_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_payment_performance",
+            "source_file": "vw_payment_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_product_sales",
+            "source_file": "vw_product_sales.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_review_performance",
+            "source_file": "vw_review_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_seller_geographic_performance",
+            "source_file": "vw_seller_geographic_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_category_performance",
+            "source_file": "vw_category_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_customer_performance",
+            "source_file": "vw_customer_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_delivery_satisfaction",
+            "source_file": "vw_delivery_satisfaction.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_executive_kpis",
+            "source_file": "vw_executive_kpis.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_geographic_performance",
+            "source_file": "vw_geographic_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_geolocation_by_zip_quality",
+            "source_file": "vw_geolocation_by_zip_quality.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_monthly_sales_performance",
+            "source_file": "vw_monthly_sales_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_order_sales_reconciled",
+            "source_file": "vw_order_sales_reconciled.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_seller_performance",
+            "source_file": "vw_seller_performance.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_customer_geography",
+            "source_file": "vw_customer_geography.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_seller_geography",
+            "source_file": "vw_seller_geography.sql",
+            "status": "PASS"
+        },
+        {
+            "view_name": "vw_delivery_geographic_performance",
+            "source_file": "vw_delivery_geographic_performance.sql",
+            "status": "PASS"
+        }
+    ],
+    "overall_status": "PASS"
+}
