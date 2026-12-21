@@ -1,0 +1,181 @@
+
+/* =====================================================
+   E-COMMERCE BI & DECISION SUPPORT SYSTEM
+   Enterprise Dashboard Theme
+   ===================================================== */
+
+:root {
+    --navy: #142B4A;
+    --teal: #167D8D;
+    --amber: #E8A23A;
+    --green: #27866D;
+    --red: #D9534F;
+    --background: #F4F7FB;
+    --white: #FFFFFF;
+    --border: #E2E8F0;
+    --muted: #64748B;
+    --text: #334155;
+}
+
+/* Application background */
+.stApp {
+    background-color: var(--background);
+}
+
+/* Main content layout */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1500px;
+}
+
+/* Typography */
+h1, h2, h3 {
+    color: var(--navy) !important;
+    font-weight: 700 !important;
+}
+
+h1 {
+    letter-spacing: -0.5px;
+}
+
+p, label, .stMarkdown {
+    color: var(--text);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: var(--navy);
+}
+
+section[data-testid="stSidebar"] * {
+    color: var(--white);
+}
+
+section[data-testid="stSidebar"] [data-testid="stSidebarNav"] {
+    padding-top: 1rem;
+}
+
+section[data-testid="stSidebar"] a {
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+section[data-testid="stSidebar"] a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* KPI metric cards */
+div[data-testid="stMetric"] {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--teal);
+    padding: 14px 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(20, 43, 74, 0.05);
+    min-height: 105px;
+}
+
+/* KPI labels */
+div[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* KPI values - responsive sizing */
+div[data-testid="stMetricValue"] {
+    color: var(--navy) !important;
+    font-weight: 700;
+    line-height: 1.2;
+    overflow: visible;
+}
+
+div[data-testid="stMetricValue"] div,
+div[data-testid="stMetricValue"] p {
+    font-size: clamp(1.15rem, 1.6vw, 1.8rem) !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
+
+/* Metric help icons */
+div[data-testid="stMetric"] [data-testid="stTooltipIcon"] {
+    color: var(--muted);
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: var(--teal);
+    color: var(--white);
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    padding: 0.55rem 1.2rem;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: var(--navy);
+    color: var(--white);
+    border: none;
+}
+
+/* Data tables */
+div[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Select boxes and multiselect */
+div[data-baseweb="select"] {
+    border-radius: 7px;
+}
+
+/* Input fields */
+div[data-baseweb="input"] {
+    border-radius: 7px;
+}
+
+/* Section separators */
+hr {
+    border-color: var(--border);
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Alerts and status messages */
+div[data-testid="stAlert"] {
+    border-radius: 8px;
+}
+
+/* Form containers */
+div[data-testid="stForm"] {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Captions */
+.stCaption {
+    color: var(--muted) !important;
+}
+
+/* Expanders */
+div[data-testid="stExpander"] {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+/* Links */
+a {
+    color: var(--teal);
+}
+
+/* Footer */
+footer {
+    visibility: hidden;
+}

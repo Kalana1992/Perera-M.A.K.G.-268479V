@@ -9,9 +9,6 @@ SELECT
     COUNT(DISTINCT o.order_id)
         AS total_orders,
 
-    COUNT(DISTINCT o.customer_id)
-        AS purchasing_customers,
-
     ROUND(
         SUM(os.merchandise_value), 2
     ) AS merchandise_revenue,

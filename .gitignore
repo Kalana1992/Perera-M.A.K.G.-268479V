@@ -42,3 +42,9 @@ Thumbs.db
 # Power BI binary files (manage separately)
 *.pbix
 *.pbit
+
+# Backup and temporary files
+*.bak
+*.backup*
+app_backup*.py
+*:Zone.Identifier
